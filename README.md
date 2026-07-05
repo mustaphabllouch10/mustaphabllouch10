@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Mustapha
 
-<!--
-**mustaphabllouch10/mustaphabllouch10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer from Morocco 🇲🇦
 
-Here are some ideas to get you started:
+I enjoy building modern web applications with Laravel, React, and Express.js while continuously learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ About Me
+
+- 💻 Full Stack Web Developer
+- 🌱 Currently improving my Laravel , express and React skills
+- 🎯 Interested in Backend Development & REST APIs
+- 🚀 Passionate about building software, curious about DevOps.
+- 📍 Morocco
+
+  
+## 🛠 Tech Stack
+
+### Languages
+
+JavaScript • PHP • HTML • CSS • Python 
+
+### Frameworks
+
+Laravel • React • Express.js
+
+### Database
+
+MySQL • MongoDB • Postgresql
+
+### Tools
+
+Git • GitHub • Postman • VS Code
+
+
