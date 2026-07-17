@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mustapha
 
-Full Stack Developer from Morocco 🇲🇦
+Full Stack Developer from Morocco 
 
 I enjoy building modern web applications with Laravel, React, and Express.js while continuously learning new technologies.
 
@@ -30,5 +30,10 @@ MySQL • MongoDB • Postgresql
 ### Tools
 
 Git • GitHub • Postman • VS Code
+
+## Contact 
+Linkedin : https://www.linkedin.com/in/mustaphabllouch10
+Email : mustaphabllouch10@gmail.com
+Portfolio : https://mustaphabllouch.vercel.app
 
 
