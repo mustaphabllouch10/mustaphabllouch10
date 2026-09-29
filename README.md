@@ -1,19 +1,19 @@
-# Hi 👋, I'm Mustapha
+# Hi , I'm Mustapha
 
 Full Stack Developer from Morocco 
 
 I enjoy building modern web applications with Laravel, React, and Express.js while continuously learning new technologies.
 
-## ⚡ About Me
+##  About Me
 
-- 💻 Full Stack Web Developer
-- 🌱 Currently improving my Laravel , express and React skills
-- 🎯 Interested in Backend Development & REST APIs
-- 🚀 Passionate about building software, curious about DevOps.
-- 📍 Morocco
+-  Full Stack Web Developer
+-  Currently improving my Laravel , express and React skills
+-  Interested in Backend Development & REST APIs
+-  Passionate about building software, curious about DevOps.
+-  Morocco
 
   
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Languages
 
